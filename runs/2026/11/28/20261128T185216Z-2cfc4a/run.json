@@ -1,0 +1,900 @@
+{
+ "run_id": "20261128T185216Z-2cfc4a",
+ "started_at": "2026-11-28T18:52:16.178081+00:00",
+ "code_version": "dbc45b99d88713b63823768b88f0770fe1d85ff9",
+ "cutoffs": [],
+ "missed": [],
+ "settlement": [
+  {
+   "event_ticker": "KXHIGHCHI-26NOV26",
+   "polled_at": "2026-11-28T19:00:01.333845+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHCHI-26NOV27",
+   "polled_at": "2026-11-28T19:00:01.527148+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHDEN-26NOV26",
+   "polled_at": "2026-11-28T19:00:01.719952+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHDEN-26NOV27",
+   "polled_at": "2026-11-28T19:00:01.945132+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHLAX-26NOV26",
+   "polled_at": "2026-11-28T19:00:02.158421+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHLAX-26NOV27",
+   "polled_at": "2026-11-28T19:00:02.369734+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHMIA-26NOV26",
+   "polled_at": "2026-11-28T19:00:02.577641+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHMIA-26NOV27",
+   "polled_at": "2026-11-28T19:00:02.785382+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHNY-26NOV26",
+   "polled_at": "2026-11-28T19:00:02.977521+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  },
+  {
+   "event_ticker": "KXHIGHNY-26NOV27",
+   "polled_at": "2026-11-28T19:00:03.169563+00:00",
+   "markets": 6,
+   "final": true,
+   "changed": false
+  }
+ ],
+ "cli": [
+  {
+   "city": "NY",
+   "changed": false
+  },
+  {
+   "city": "CHI",
+   "changed": false
+  },
+  {
+   "city": "MIA",
+   "changed": false
+  },
+  {
+   "city": "DEN",
+   "changed": false
+  },
+  {
+   "city": "LAX",
+   "changed": false
+  }
+ ],
+ "fetches": [
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?series_ticker=KXHIGHDEN&status=open&limit=200",
+   "requested_at": "2026-11-28T18:52:16.484827+00:00",
+   "received_at": "2026-11-28T18:52:16.694643+00:00",
+   "elapsed_seconds": 0.209818,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 18:52:16 GMT",
+   "bytes": 34739,
+   "sha256": "02693fa4d1d005a34d99db3198403bfb9332840ff6b81440760a5d489f3560d5",
+   "error": null,
+   "attempts": 1,
+   "kind": "noon_kalshi_markets",
+   "path": "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/DEN/kalshi_markets.json",
+   "stored_gzip": false
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KXHIGHDEN-26NOV28-B43.5&tickers=KXHIGHDEN-26NOV28-B45.5&tickers=KXHIGHDEN-26NOV28-B47.5&tickers=KXHIGHDEN-26NOV28-B49.5&tickers=KXHIGHDEN-26NOV28-T43&tickers=KXHIGHDEN-26NOV28-T50",
+   "requested_at": "2026-11-28T19:00:00.000170+00:00",
+   "received_at": "2026-11-28T19:00:00.173078+00:00",
+   "elapsed_seconds": 0.172911,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:00 GMT",
+   "bytes": 5359,
+   "sha256": "050b425c809857d7c9d92ee48364294a95a6c82679f3f48df7d15fcb7eb4b4ac",
+   "error": null,
+   "attempts": 1,
+   "kind": "noon_kalshi_books_1",
+   "path": "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/books_1.json",
+   "stored_gzip": false
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KXHIGHDEN-26NOV28-B43.5&tickers=KXHIGHDEN-26NOV28-B45.5&tickers=KXHIGHDEN-26NOV28-B47.5&tickers=KXHIGHDEN-26NOV28-B49.5&tickers=KXHIGHDEN-26NOV28-T43&tickers=KXHIGHDEN-26NOV28-T50",
+   "requested_at": "2026-11-28T19:00:01.173191+00:00",
+   "received_at": "2026-11-28T19:00:01.330917+00:00",
+   "elapsed_seconds": 0.157726,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:01 GMT",
+   "bytes": 5358,
+   "sha256": "bea05514a81eb5e2767d191efd7937861207ec4ecc6a21626b17a29daca35da5",
+   "error": null,
+   "attempts": 1,
+   "kind": "noon_kalshi_books_2",
+   "path": "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/books_2.json",
+   "stored_gzip": false
+  },
+  {
+   "url": "https://api.weather.gov/stations/KDEN/observations?start=2026-11-28T07%3A00%3A00.000000Z&end=2026-11-28T19%3A00%3A00Z",
+   "requested_at": "2026-11-28T18:59:30.000523+00:00",
+   "received_at": "2026-11-28T18:59:30.543166+00:00",
+   "elapsed_seconds": 0.542646,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 18:59:30 GMT",
+   "bytes": 237245,
+   "sha256": "6afd7efc0d7dbe6fef1f6c8d18292503120ce3479771f601b68a8e6729c7c945",
+   "error": null,
+   "attempts": 1,
+   "kind": "noon_nws_observations",
+   "path": "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/DEN/nws_observations.json",
+   "stored_gzip": false
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHCHI-26NOV26&limit=200",
+   "requested_at": "2026-11-28T19:00:01.333845+00:00",
+   "received_at": "2026-11-28T19:00:01.526564+00:00",
+   "elapsed_seconds": 0.192725,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:01 GMT",
+   "bytes": 17939,
+   "sha256": "168a8624b23df971bab2d0df6ed4d3a988caee44e07ddee0f2635cadc9efd9a8",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHCHI-26NOV27&limit=200",
+   "requested_at": "2026-11-28T19:00:01.527148+00:00",
+   "received_at": "2026-11-28T19:00:01.719512+00:00",
+   "elapsed_seconds": 0.192367,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:01 GMT",
+   "bytes": 17958,
+   "sha256": "de0872be0174a8b12b5a73266a39fdedeb3b140f737b085520dbf48007406214",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHDEN-26NOV26&limit=200",
+   "requested_at": "2026-11-28T19:00:01.719952+00:00",
+   "received_at": "2026-11-28T19:00:01.944502+00:00",
+   "elapsed_seconds": 0.224555,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:01 GMT",
+   "bytes": 17925,
+   "sha256": "9bb1dd9b753eb252861cc8577977260f76c1384b21b4d12b217c22f4844828f7",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHDEN-26NOV27&limit=200",
+   "requested_at": "2026-11-28T19:00:01.945132+00:00",
+   "received_at": "2026-11-28T19:00:02.157878+00:00",
+   "elapsed_seconds": 0.212749,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:02 GMT",
+   "bytes": 17933,
+   "sha256": "909ad9580d39244266c6a3b9fc4004321b066ad92a679ab617c28627d4ca9862",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHLAX-26NOV26&limit=200",
+   "requested_at": "2026-11-28T19:00:02.158421+00:00",
+   "received_at": "2026-11-28T19:00:02.369121+00:00",
+   "elapsed_seconds": 0.210706,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:02 GMT",
+   "bytes": 17983,
+   "sha256": "8a56c22157d986fd9d4d4845477baac3786d914dbd0bb2ecbfc1bd24421f22f6",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHLAX-26NOV27&limit=200",
+   "requested_at": "2026-11-28T19:00:02.369734+00:00",
+   "received_at": "2026-11-28T19:00:02.577243+00:00",
+   "elapsed_seconds": 0.207511,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:02 GMT",
+   "bytes": 18015,
+   "sha256": "24c80eea54366b75796d9c0314f8694943777c4a659b1c2a921b17e3a90e6ea8",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHMIA-26NOV26&limit=200",
+   "requested_at": "2026-11-28T19:00:02.577641+00:00",
+   "received_at": "2026-11-28T19:00:02.784946+00:00",
+   "elapsed_seconds": 0.207309,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:02 GMT",
+   "bytes": 17914,
+   "sha256": "b5920afaf87e642c866d0869bf6c8f72a0eea498490090c27f719b0fbb30878d",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHMIA-26NOV27&limit=200",
+   "requested_at": "2026-11-28T19:00:02.785382+00:00",
+   "received_at": "2026-11-28T19:00:02.977116+00:00",
+   "elapsed_seconds": 0.191737,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:02 GMT",
+   "bytes": 17928,
+   "sha256": "ee70c6b1f98d4359322e0322976c0446eea0fb5625895dca5b0845a7cfb0d9c5",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHNY-26NOV26&limit=200",
+   "requested_at": "2026-11-28T19:00:02.977521+00:00",
+   "received_at": "2026-11-28T19:00:03.169129+00:00",
+   "elapsed_seconds": 0.191612,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:03 GMT",
+   "bytes": 18001,
+   "sha256": "d1a38bb09c4799fecb2e28e76d3918fab8d84b7ccafb431b2484d605e524fc6f",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KXHIGHNY-26NOV27&limit=200",
+   "requested_at": "2026-11-28T19:00:03.169563+00:00",
+   "received_at": "2026-11-28T19:00:03.375194+00:00",
+   "elapsed_seconds": 0.205636,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:03 GMT",
+   "bytes": 18010,
+   "sha256": "8da6e65d1e1e6547af3c97a4db1af4e505222f34a92a8bab415693334736c3cf",
+   "error": null,
+   "attempts": 1,
+   "kind": "kalshi_settlement_poll"
+  },
+  {
+   "url": "https://forecast.weather.gov/product.php?site=OKX&issuedby=NYC&product=CLI&format=TXT&version=1&glossary=0",
+   "requested_at": "2026-11-28T19:00:03.375724+00:00",
+   "received_at": "2026-11-28T19:00:04.254512+00:00",
+   "elapsed_seconds": 0.878791,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:04 GMT",
+   "bytes": 28203,
+   "sha256": "4bfb07b987c172805dabe604ea13d979cba1e356498374b5b4f9ed89dbdef6af",
+   "error": null,
+   "attempts": 1,
+   "kind": "nws_cli"
+  },
+  {
+   "url": "https://forecast.weather.gov/product.php?site=LOT&issuedby=MDW&product=CLI&format=TXT&version=1&glossary=0",
+   "requested_at": "2026-11-28T19:00:04.254788+00:00",
+   "received_at": "2026-11-28T19:00:04.997816+00:00",
+   "elapsed_seconds": 0.743031,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:04 GMT",
+   "bytes": 27895,
+   "sha256": "15ad56d7ef84dad9a837f1504f026cf891b961bb03f97648f1a10d236b449e50",
+   "error": null,
+   "attempts": 1,
+   "kind": "nws_cli"
+  },
+  {
+   "url": "https://forecast.weather.gov/product.php?site=MFL&issuedby=MIA&product=CLI&format=TXT&version=1&glossary=0",
+   "requested_at": "2026-11-28T19:00:04.997959+00:00",
+   "received_at": "2026-11-28T19:00:05.257328+00:00",
+   "elapsed_seconds": 0.259373,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:05 GMT",
+   "bytes": 28085,
+   "sha256": "86707e9351f13d85d25fe10717160a0275ef831017df18949627a1426479086a",
+   "error": null,
+   "attempts": 1,
+   "kind": "nws_cli"
+  },
+  {
+   "url": "https://forecast.weather.gov/product.php?site=BOU&issuedby=DEN&product=CLI&format=TXT&version=1&glossary=0",
+   "requested_at": "2026-11-28T19:00:05.257468+00:00",
+   "received_at": "2026-11-28T19:00:05.577348+00:00",
+   "elapsed_seconds": 0.319884,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:05 GMT",
+   "bytes": 27183,
+   "sha256": "6b07f18207422b92297a54637de033398956246502d83107a67ba4ec0d496920",
+   "error": null,
+   "attempts": 1,
+   "kind": "nws_cli"
+  },
+  {
+   "url": "https://forecast.weather.gov/product.php?site=LOX&issuedby=LAX&product=CLI&format=TXT&version=1&glossary=0",
+   "requested_at": "2026-11-28T19:00:05.577480+00:00",
+   "received_at": "2026-11-28T19:00:05.932722+00:00",
+   "elapsed_seconds": 0.355245,
+   "http_status": 200,
+   "server_date": "Sat, 28 Nov 2026 19:00:05 GMT",
+   "bytes": 28142,
+   "sha256": "65a78c7783dbb0a3df8a461bbbf05889d5e9465771dce1355a502ef88dcedffb",
+   "error": null,
+   "attempts": 1,
+   "kind": "nws_cli"
+  }
+ ],
+ "errors": [],
+ "noon": [
+  {
+   "kind": "noon_lst",
+   "cutoff_utc": "2026-11-28T19:00:00.000000+00:00",
+   "started_before_cutoff": true,
+   "note": "inputs only (observations, markets, books); no settlement data",
+   "cities": {
+    "DEN": {
+     "series": "KXHIGHDEN",
+     "event_ticker": "KXHIGHDEN-26NOV28",
+     "target_date": "2026-11-28",
+     "station": "KDEN",
+     "climate_day_utc": [
+      "2026-11-28T07:00:00.000000+00:00",
+      "2026-11-29T07:00:00.000000+00:00"
+     ],
+     "tickers": [
+      "KXHIGHDEN-26NOV28-B43.5",
+      "KXHIGHDEN-26NOV28-B45.5",
+      "KXHIGHDEN-26NOV28-B47.5",
+      "KXHIGHDEN-26NOV28-B49.5",
+      "KXHIGHDEN-26NOV28-T43",
+      "KXHIGHDEN-26NOV28-T50"
+     ],
+     "problems": [],
+     "observations": {
+      "ok": true,
+      "requested_at": "2026-11-28T18:59:30.000523+00:00",
+      "received_at": "2026-11-28T18:59:30.543166+00:00",
+      "http_status": 200,
+      "error": null,
+      "received_before_cutoff": true,
+      "no_answer_in_time": false,
+      "audit_only": false,
+      "reports": 60,
+      "usable_reports": 60,
+      "usable": [
+       {
+        "timestamp": "2026-11-28T07:05:00+00:00",
+        "temperature_c": 10,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T07:10:00+00:00",
+        "temperature_c": 9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T07:15:00+00:00",
+        "temperature_c": 9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T07:25:00+00:00",
+        "temperature_c": 9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T07:30:00+00:00",
+        "temperature_c": 10,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T07:45:00+00:00",
+        "temperature_c": 11,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T07:53:00+00:00",
+        "temperature_c": 10.6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T08:25:00+00:00",
+        "temperature_c": 9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T08:30:00+00:00",
+        "temperature_c": 9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T08:45:00+00:00",
+        "temperature_c": 7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T09:20:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T09:25:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T09:30:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T09:35:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T09:40:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T09:53:00+00:00",
+        "temperature_c": 7.8,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T10:53:00+00:00",
+        "temperature_c": 3.9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T11:35:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T11:40:00+00:00",
+        "temperature_c": 4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T11:45:00+00:00",
+        "temperature_c": 4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T11:50:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T11:55:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:00:00+00:00",
+        "temperature_c": 4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:05:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:10:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:15:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:20:00+00:00",
+        "temperature_c": 7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:40:00+00:00",
+        "temperature_c": 5,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:45:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T12:55:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T13:00:00+00:00",
+        "temperature_c": 7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T13:05:00+00:00",
+        "temperature_c": 6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T13:45:00+00:00",
+        "temperature_c": 4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T13:50:00+00:00",
+        "temperature_c": 4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T13:55:00+00:00",
+        "temperature_c": 4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T14:25:00+00:00",
+        "temperature_c": 7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T14:53:00+00:00",
+        "temperature_c": 9.4,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T14:55:00+00:00",
+        "temperature_c": 9,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T15:00:00+00:00",
+        "temperature_c": 10,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T15:25:00+00:00",
+        "temperature_c": 7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T15:45:00+00:00",
+        "temperature_c": 7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T15:53:00+00:00",
+        "temperature_c": 7.2,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T16:00:00+00:00",
+        "temperature_c": 8,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T16:40:00+00:00",
+        "temperature_c": 12,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T16:50:00+00:00",
+        "temperature_c": 12,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T16:53:00+00:00",
+        "temperature_c": 11.7,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T16:55:00+00:00",
+        "temperature_c": 12,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:05:00+00:00",
+        "temperature_c": 12,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:10:00+00:00",
+        "temperature_c": 13,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:15:00+00:00",
+        "temperature_c": 13,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:20:00+00:00",
+        "temperature_c": 14,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:25:00+00:00",
+        "temperature_c": 14,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:30:00+00:00",
+        "temperature_c": 14,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T17:53:00+00:00",
+        "temperature_c": 15.6,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T18:00:00+00:00",
+        "temperature_c": 16,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T18:05:00+00:00",
+        "temperature_c": 16,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T18:10:00+00:00",
+        "temperature_c": 16,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T18:15:00+00:00",
+        "temperature_c": 15,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T18:35:00+00:00",
+        "temperature_c": 16,
+        "qc": "V"
+       },
+       {
+        "timestamp": "2026-11-28T18:45:00+00:00",
+        "temperature_c": 14,
+        "qc": "V"
+       }
+      ],
+      "newest_usable_timestamp": "2026-11-28T18:45:00+00:00",
+      "newest_usable_age_seconds": 900.0,
+      "tries": 1
+     },
+     "books_missing_first": [],
+     "books_missing_recheck": [],
+     "status": "captured",
+     "eligible": true,
+     "reason_code": "on_time",
+     "paper_fill_eligible": true,
+     "paper_fill_reason": "complete_recheck"
+    }
+   },
+   "books": {
+    "tickers_requested": 6,
+    "tickers_returned_first": 6,
+    "first_requested_at": "2026-11-28T19:00:00.000170+00:00",
+    "first_received_at": "2026-11-28T19:00:00.173078+00:00",
+    "second_requested_at": "2026-11-28T19:00:01.173191+00:00",
+    "second_received_at": "2026-11-28T19:00:01.330917+00:00",
+    "request_lateness_seconds": 0.00017,
+    "receipt_lateness_seconds": 0.173078,
+    "recheck_gap_seconds": 1.00011,
+    "timing_eligible": true,
+    "timing_reason_code": "on_time",
+    "first_ok": true,
+    "recheck_ok": true,
+    "note": "raw books (full depth) are in books_1.json and books_2.json",
+    "quotes_first": {
+     "KXHIGHDEN-26NOV28-B43.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "26710.10"
+     },
+     "KXHIGHDEN-26NOV28-B45.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "26602.10"
+     },
+     "KXHIGHDEN-26NOV28-B47.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "26411.24"
+     },
+     "KXHIGHDEN-26NOV28-B49.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "23957.48"
+     },
+     "KXHIGHDEN-26NOV28-T43": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "28031.11"
+     },
+     "KXHIGHDEN-26NOV28-T50": {
+      "yes_bid": "0.9900",
+      "yes_bid_size": "16051.05",
+      "yes_ask": null,
+      "yes_ask_size": null
+     }
+    },
+    "quotes_recheck": {
+     "KXHIGHDEN-26NOV28-B43.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "26710.10"
+     },
+     "KXHIGHDEN-26NOV28-B45.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "26602.10"
+     },
+     "KXHIGHDEN-26NOV28-B47.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "26411.24"
+     },
+     "KXHIGHDEN-26NOV28-B49.5": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "23957.48"
+     },
+     "KXHIGHDEN-26NOV28-T43": {
+      "yes_bid": null,
+      "yes_bid_size": null,
+      "yes_ask": "0.0100",
+      "yes_ask_size": "28031.11"
+     },
+     "KXHIGHDEN-26NOV28-T50": {
+      "yes_bid": "0.9900",
+      "yes_bid_size": "16051.05",
+      "yes_ask": null,
+      "yes_ask_size": null
+     }
+    },
+    "depth_first": {
+     "KXHIGHDEN-26NOV28-B43.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 35,
+      "no_contracts": "35814.54"
+     },
+     "KXHIGHDEN-26NOV28-B45.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 46,
+      "no_contracts": "35905.57"
+     },
+     "KXHIGHDEN-26NOV28-B47.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 46,
+      "no_contracts": "35780.36"
+     },
+     "KXHIGHDEN-26NOV28-B49.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 47,
+      "no_contracts": "33687.52"
+     },
+     "KXHIGHDEN-26NOV28-T43": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 35,
+      "no_contracts": "37082.17"
+     },
+     "KXHIGHDEN-26NOV28-T50": {
+      "yes_levels": 42,
+      "yes_contracts": "69135.68",
+      "no_levels": 0,
+      "no_contracts": "0"
+     }
+    },
+    "depth_recheck": {
+     "KXHIGHDEN-26NOV28-B43.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 35,
+      "no_contracts": "35794.54"
+     },
+     "KXHIGHDEN-26NOV28-B45.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 46,
+      "no_contracts": "35882.57"
+     },
+     "KXHIGHDEN-26NOV28-B47.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 46,
+      "no_contracts": "35757.36"
+     },
+     "KXHIGHDEN-26NOV28-B49.5": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 47,
+      "no_contracts": "33667.52"
+     },
+     "KXHIGHDEN-26NOV28-T43": {
+      "yes_levels": 0,
+      "yes_contracts": "0",
+      "no_levels": 35,
+      "no_contracts": "37062.17"
+     },
+     "KXHIGHDEN-26NOV28-T50": {
+      "yes_levels": 42,
+      "yes_contracts": "69115.68",
+      "no_levels": 0,
+      "no_contracts": "0"
+     }
+    }
+   }
+  }
+ ],
+ "noon_missed": [],
+ "finished_at": "2026-11-28T19:00:05.933341+00:00",
+ "files": {
+  "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/DEN/kalshi_markets.json": {
+   "bytes": 34739,
+   "sha256": "02693fa4d1d005a34d99db3198403bfb9332840ff6b81440760a5d489f3560d5"
+  },
+  "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/DEN/nws_observations.json": {
+   "bytes": 237245,
+   "sha256": "6afd7efc0d7dbe6fef1f6c8d18292503120ce3479771f601b68a8e6729c7c945"
+  },
+  "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/books_1.json": {
+   "bytes": 5359,
+   "sha256": "050b425c809857d7c9d92ee48364294a95a6c82679f3f48df7d15fcb7eb4b4ac"
+  },
+  "runs/2026/11/28/20261128T185216Z-2cfc4a/noon_20261128T1900Z/books_2.json": {
+   "bytes": 5358,
+   "sha256": "bea05514a81eb5e2767d191efd7937861207ec4ecc6a21626b17a29daca35da5"
+  }
+ }
+}
